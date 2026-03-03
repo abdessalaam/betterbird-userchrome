@@ -2,6 +2,11 @@
 
 **Custom `userChrome.css` and `userContent.css` for Betterbird; should also be compatible with Thunderbird**
 
+> IMPORTANT NOTE  
+> Work in Progress:   
+> ***this repo is still only a draft***  
+
+
 ## What is `betterbird-userchrome`  
 
 This repository provides a modular, community-maintained CSS setup to customise the Betterbird interface, layout, and content styling using custom `userChrome.css` and `userContent.css` for Betterbird, that should hopefully be fully compatible with Thunderbird.  
